@@ -1,0 +1,48 @@
+#: locale=es
+
+## Acción
+
+### URL
+WebFrame_34EFFAAA_77DA_7B02_41E2_D10F8E97E81B.url = https://www.muuto.com/product/Strand-Pendant-Lamp--SDPENO60/SDPENO6001/
+WebFrame_A5D0DD9B_4F46_35FB_4137_47FB50331E0D_mobile.url = https://www.muuto.com/product/Strand-Pendant-Lamp--SDPENO60/SDPENO6001/
+
+## Media
+
+### Floorplan
+
+### Imágen
+imlevel_3AD2FEC3_37DC_6D8C_41A2_49B0AE1B06E7.url = media/map_2AE75E2E_9C2B_4F87_4102_E06CBAEC4EF7_es_0.webp
+imlevel_3AD21EC4_37DC_6D94_41BF_26E8A8D9D1B5.url = media/map_2AE75E2E_9C2B_4F87_4102_E06CBAEC4EF7_es_1.webp
+imlevel_3AD21EC5_37DC_6D94_41C6_9C3C2E06D5A3.url = media/map_2AE75E2E_9C2B_4F87_4102_E06CBAEC4EF7_es_2.webp
+imlevel_3AD20EC5_37DC_6D94_41C3_F2C24E5981FB.url = media/map_2AE75E2E_9C2B_4F87_4102_E06CBAEC4EF7_es_3.webp
+imlevel_3AD23EC5_37DC_6D94_41CA_B8084DE50456.url = media/map_2AE75E2E_9C2B_4F87_4102_E06CBAEC4EF7_es_4.webp
+
+### Título
+map_2AE75E2E_9C2B_4F87_4102_E06CBAEC4EF7.label = Altura - plano
+panorama_3C9C3F63_366E_20A9_41B3_8933E90140CF.label = Baño
+panorama_3D66881E_366F_E09B_41AC_D754A2D7A72D.label = Cocina y comedor
+panorama_3DB0725D_366F_E099_4191_A8DA1C505074.label = Dormitorio
+panorama_3C9C1BDC_366E_2798_41A7_D5A5E4DDC57D.label = Entrada
+
+## Skin
+
+### Texto Multilínea
+HTMLText_7C4A7719_1191_35B2_41DD_AF2D5774653D.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:14px;">Pintura abstracta en tonos de marrón y beis con una textura tipo moteada.</SPAN></SPAN></DIV></div>
+HTMLText_706B69E9_8128_5953_418F_7B8E0775EED0_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:14px;">Pintura abstracta en tonos de marrón y beis con una textura tipo moteada.</SPAN></SPAN></DIV></div>
+HTMLText_714810A6_421D_4881_415B_E047AC7FBE73.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:15px;">Abstract Scenery No1 Poster</SPAN></SPAN></DIV></div>
+HTMLText_77091BDE_941D_6F90_415B_8A829E2A3809.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:15px;">Escenas</SPAN></SPAN></DIV></div>
+HTMLText_FBB0C1C9_A441_12EF_41FA_CC13C517A19D.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:15px;">Modelo 3D</SPAN></SPAN></DIV></div>
+HTMLText_C835353D_9E6C_F65A_410F_9469BDA628F8.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:15px;">Plano</SPAN></SPAN></DIV></div>
+HTMLText_1F0B178A_6F7D_23A6_41ED_0C7357FA7987.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:15px;">Web</SPAN></SPAN></DIV></div>
+HTMLText_446D8340_5812_890C_4156_C55424A80D28_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:16px;">Abstract Scenery No1 Poster</SPAN></SPAN></DIV></div>
+HTMLText_5EB82CEE_C827_8514_41EB_5507A14CDAB6_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:16px;">Escenas</SPAN></SPAN></DIV></div>
+HTMLText_99C43063_1D19_DB6B_4113_4D852DCE0C01_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:16px;">Modelo 3D</SPAN></SPAN></DIV></div>
+HTMLText_E8BDAF35_B6BB_265A_4182_CA8D03957D33_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:16px;">Plano</SPAN></SPAN></DIV></div>
+HTMLText_EF134074_48E8_4796_41FE_3E7B4FB29047_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:'Space Grotesk Medium';"><SPAN STYLE="color:#f2f2ef;font-size:16px;">Web</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Altura
